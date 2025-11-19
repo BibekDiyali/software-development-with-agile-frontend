@@ -1,0 +1,92 @@
+.container {
+  text-align: center;
+  padding: 100px;
+  
+}
+
+
+.bannerSection {
+  position: relative;
+  width: 100%;
+  height: 400px;
+  overflow: hidden;
+}
+
+.bannerImage {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+
+.overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: white;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.enrollButton {
+  position: absolute;
+  margin-top:10px;
+  left: 50px;
+  top: 45%;
+  background-color: #d4af37; 
+  color: white;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.enrollButton:hover {
+  background-color: #b8962f;
+}
+
+
+.textCenter {
+  text-align: center;
+}
+
+.textCenter h1 {
+  font-size: 2.5rem;
+  font-weight: 700;
+}
+
+
+.featuredTitle {
+  margin-top: 40px;
+  font-size: 1.8rem;
+}
+
+.featuredGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 20px;
+  margin: 20px auto;
+  max-width: 1000px;
+  padding: 0 20px;
+}
+
+.productCard {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+  padding: 15px;
+  text-align: center;
+}
+
+.productCard img {
+  width: 100%;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+}

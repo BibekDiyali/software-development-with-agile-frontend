@@ -1,0 +1,36 @@
+.contactContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: #f9f9f9;
+  min-height: 100vh;
+  padding: 100px 20px 40px; 
+}
+
+.contactContainer h1 {
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.contactDetails {
+  background-color: #ffffff;
+  padding: 30px 40px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  max-width: 500px;
+  width: 100%;
+  text-align: left;
+}
+
+.contactDetails p {
+  font-size: 1.1rem;
+  margin: 12px 0;
+  color: #555;
+  line-height: 1.5;
+}
+
+.contactDetails strong {
+  color: #007bff; 
+}
